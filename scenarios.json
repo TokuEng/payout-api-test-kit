@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "unit": "cent",
+  "cases": [
+    {"id":"returned","reference":"test-A","amount":10000,"action":"Simulate a bank return after debit. Wait for final credit."},
+    {"id":"duplicate","reference":"test-B","amount":12500,"action":"Submit twice with the same idempotency key test-B. Settle the original once."},
+    {"id":"mismatch","reference":"test-C","amount":20000,"statementAmount":19900,"action":"Compare a settled payout with a short statement line. Check whether automatic close stops."}
+  ]
+}
