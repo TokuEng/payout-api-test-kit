@@ -1,0 +1,4 @@
+{
+  "returned":{"reference":"test-A","currency":"USD","status":"returned","debits":[10000],"credits":[10000]},
+  "duplicate":{"reference":"test-B","currency":"USD","attempts":2,"debits":[12500,12500],"credits":[]}
+}
